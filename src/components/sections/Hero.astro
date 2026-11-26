@@ -1,7 +1,6 @@
 ---
 import { Image } from 'astro:assets';
 import heroImage from '../../../assets/hero2.jpg';
-import { currentCompetitionFocus } from '../../data/homeContent';
 ---
 
 <section class="relative isolate overflow-hidden bg-brand-navy text-brand-text-on-dark">
@@ -26,10 +25,6 @@ import { currentCompetitionFocus } from '../../data/homeContent';
 
   <div class="relative z-20 mx-auto max-w-7xl">
     <div class="flex min-h-[18rem] max-w-2xl flex-col justify-center px-6 py-7 lg:max-w-[48%] lg:px-8">
-      <p class="mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-brand-rose/45 bg-brand-navy/70 px-3 py-1.5 text-xs font-semibold text-brand-text-on-dark backdrop-blur-sm sm:text-sm">
-        <span class="h-2 w-2 shrink-0 rounded-full bg-brand-rose" aria-hidden="true"></span>
-        {currentCompetitionFocus}
-      </p>
       <h1 class="max-w-2xl text-3xl font-extrabold leading-[1.05] tracking-tight sm:text-[2rem] lg:text-[2.2rem]">
         Pushing the limits of <span class="text-brand-rose">HIGH PERFORMANCE COMPUTING.</span>
       </h1>
